@@ -1,0 +1,16 @@
+# Compiled solver binary (rebuild with: make solver)
+sim/libfdtd.so
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# openEMS temporary simulation output folders
+openems_*_sim/
+
+# KiCad backup/lock files
+*-backups/
+*.kicad_pcb-bak
+*.lck
+fp-info-cache

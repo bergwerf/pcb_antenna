@@ -1,0 +1,127 @@
+{
+  "design": "5.80 GHz 2x1 Corporate-Fed Inset Microstrip Patch Array",
+  "fr4": {
+    "params": {
+      "L_patch_mm": 11.66,
+      "W_patch_mm": 15.8,
+      "y_inset_mm": 1.84,
+      "inset_gap_mm": 0.6,
+      "elem_spacing_mm": 31.0,
+      "w_50_mm": 1.52,
+      "w_100_mm": 0.35,
+      "miter_pct_100": 88.0,
+      "y_tjunct_mm": 10.5,
+      "y_patch0_mm": 17.5,
+      "board_w_mm": 66.0,
+      "board_h_mm": 42.0,
+      "h_sub_mm": 0.8,
+      "er": 4.35,
+      "tan_d": 0.02
+    },
+    "metrics_init": {
+      "f_res_ghz": 5.58,
+      "s11_min_db": -14.313536224689049,
+      "s11_center_db": -3.75433078300326,
+      "worst_ism_s11_db": -2.404496100303553,
+      "vswr_center": 4.698946279334543,
+      "zin_center_re": 13.505940662258382,
+      "zin_center_im": 25.18901521632346,
+      "bw_10db_mhz": 150.00000000000034,
+      "f_low_10db_ghz": 5.51,
+      "f_high_10db_ghz": 5.66
+    },
+    "metrics_opt": {
+      "f_res_ghz": 5.8100000000000005,
+      "s11_min_db": -26.533178701984383,
+      "s11_center_db": -24.100552026879107,
+      "worst_ism_s11_db": -10.512124806599935,
+      "vswr_center": 1.1330364591668824,
+      "zin_center_re": 52.60931113302647,
+      "zin_center_im": 5.854991274614979,
+      "bw_10db_mhz": 180.0000000000006,
+      "f_low_10db_ghz": 5.72,
+      "f_high_10db_ghz": 5.9
+    },
+    "metrics_er_minus5": {
+      "f_res_ghz": 5.96,
+      "s11_min_db": -23.556938236420706,
+      "s11_center_db": -6.8674790933071215,
+      "worst_ism_s11_db": -4.541722034480815,
+      "vswr_center": 2.6599933038273504,
+      "zin_center_re": 47.146039261088355,
+      "zin_center_im": 49.334211205032375,
+      "bw_10db_mhz": 194.9999999999994,
+      "f_low_10db_ghz": 5.86,
+      "f_high_10db_ghz": 6.055
+    },
+    "metrics_er_plus5": {
+      "f_res_ghz": 5.675,
+      "s11_min_db": -22.19256467438198,
+      "s11_center_db": -8.079693816546396,
+      "worst_ism_s11_db": -4.832235899192872,
+      "vswr_center": 2.30289826644005,
+      "zin_center_re": 23.19290433671589,
+      "zin_center_im": 11.670183280063481,
+      "bw_10db_mhz": 189.9999999999995,
+      "f_low_10db_ghz": 5.58,
+      "f_high_10db_ghz": 5.77
+    },
+    "radiation_5g80": {
+      "eta_rad_pct": 47.74,
+      "D_max_dbi": 9.51,
+      "G_max_dbi": 6.3,
+      "G_real_max_dbi": 6.28,
+      "hpbw_h_deg": 50.0,
+      "hpbw_e_deg": 90.0
+    },
+    "grid_shape_fine": [
+      161,
+      114,
+      44
+    ]
+  },
+  "ro4350b": {
+    "params": {
+      "L_patch_mm": 13.25,
+      "W_patch_mm": 17.27,
+      "y_inset_mm": 2.32,
+      "inset_gap_mm": 0.6,
+      "elem_spacing_mm": 31.0,
+      "w_50_mm": 1.15,
+      "w_100_mm": 0.29,
+      "miter_pct_100": 82.1,
+      "y_tjunct_mm": 10.5,
+      "y_patch0_mm": 17.5,
+      "board_w_mm": 66.0,
+      "board_h_mm": 42.0,
+      "h_sub_mm": 0.508,
+      "er": 3.48,
+      "tan_d": 0.0037
+    },
+    "metrics_opt": {
+      "f_res_ghz": 5.805,
+      "s11_min_db": -24.80397614897487,
+      "s11_center_db": -24.597274954978573,
+      "worst_ism_s11_db": -9.216005823974271,
+      "vswr_center": 1.1251790888741275,
+      "zin_center_re": 45.19812109749789,
+      "zin_center_im": 2.9007819772936854,
+      "bw_10db_mhz": 134.99999999999977,
+      "f_low_10db_ghz": 5.735,
+      "f_high_10db_ghz": 5.87
+    },
+    "radiation_5g80": {
+      "eta_rad_pct": 58.8,
+      "D_max_dbi": 9.86,
+      "G_max_dbi": 7.56,
+      "G_real_max_dbi": 7.54,
+      "hpbw_h_deg": 50.0
+    },
+    "grid_shape_fine": [
+      165,
+      114,
+      48
+    ]
+  },
+  "total_runtime_s": 600.0
+}

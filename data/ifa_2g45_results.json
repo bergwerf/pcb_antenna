@@ -1,0 +1,83 @@
+{
+  "design": "2.45 GHz Planar Inverted-F PCB Trace Antenna (IFA)",
+  "params": {
+    "L_arm_mm": 22.3,
+    "D_tap_mm": 5.1,
+    "H_arm_mm": 5.56,
+    "W_trace_mm": 1.6,
+    "W_cpwg_mm": 1.79,
+    "CPWG_gap_mm": 0.35,
+    "X_short_mm": 11.0,
+    "GND_y_top_mm": 21.0,
+    "board_w_mm": 50.0,
+    "board_h_mm": 32.0,
+    "h_sub_mm": 1.6,
+    "er": 4.4,
+    "tan_d": 0.02
+  },
+  "init_params": {
+    "L_arm_mm": 22.5,
+    "D_tap_mm": 4.5,
+    "H_arm_mm": 7.2
+  },
+  "metrics_init": {
+    "f_res_ghz": 2.255,
+    "s11_min_db": -20.969919336874536,
+    "s11_center_db": -8.30772461312547,
+    "worst_ism_s11_db": -6.991660356061404,
+    "vswr_center": 2.248070958990835,
+    "zin_center_re": 29.71568484482465,
+    "zin_center_im": -24.86044386745479,
+    "bw_10db_mhz": 274.9999999999999,
+    "f_low_10db_ghz": 2.125,
+    "f_high_10db_ghz": 2.4
+  },
+  "metrics_opt": {
+    "f_res_ghz": 2.435,
+    "s11_min_db": -25.046669806143864,
+    "s11_center_db": -24.54175122853432,
+    "worst_ism_s11_db": -18.761554470397602,
+    "vswr_center": 1.1260324341876462,
+    "zin_center_re": 56.28430920207181,
+    "zin_center_im": 0.45352313285102347,
+    "bw_10db_mhz": 310.00000000000006,
+    "f_low_10db_ghz": 2.275,
+    "f_high_10db_ghz": 2.585
+  },
+  "metrics_er_minus5": {
+    "f_res_ghz": 2.4699999999999998,
+    "s11_min_db": -23.529966644755632,
+    "s11_center_db": -21.43411451574814,
+    "worst_ism_s11_db": -16.270828468885938,
+    "vswr_center": 1.1852673321333922,
+    "zin_center_re": 52.331962800673594,
+    "zin_center_im": 8.386634284961241,
+    "bw_10db_mhz": 324.9999999999997,
+    "f_low_10db_ghz": 2.305,
+    "f_high_10db_ghz": 2.63
+  },
+  "metrics_er_plus5": {
+    "f_res_ghz": 2.4,
+    "s11_min_db": -26.258881998525446,
+    "s11_center_db": -19.451968124425743,
+    "worst_ism_s11_db": -14.683799065804674,
+    "vswr_center": 1.2384202996371656,
+    "zin_center_re": 56.19344859596953,
+    "zin_center_im": -9.518763310939132,
+    "bw_10db_mhz": 299.99999999999983,
+    "f_low_10db_ghz": 2.25,
+    "f_high_10db_ghz": 2.55
+  },
+  "radiation_2g445": {
+    "eta_rad_pct": 89.61,
+    "D_max_dbi": 2.65,
+    "G_max_dbi": 2.17,
+    "G_real_max_dbi": 2.16
+  },
+  "grid_shape_fine": [
+    118,
+    91,
+    44
+  ],
+  "total_runtime_s": 68.1
+}
